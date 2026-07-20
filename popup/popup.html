@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark Mode</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="logo-area">
+        <div class="logo-icon">🌙</div>
+        <div class="logo-text">
+          <h1>Dark Mode</h1>
+          <span class="subtitle">Instant Tab Themes</span>
+        </div>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="toggle-active">
+        <span class="slider round"></span>
+      </label>
+    </div>
+
+    <div class="content">
+      <!-- Domain & Cache Section -->
+      <div class="section">
+        <div class="section-title">Current Website</div>
+        <div class="domain-info">
+          <div id="domain-name" class="domain-name">Checking...</div>
+          <div id="domain-status" class="domain-status">Disabled</div>
+        </div>
+        <button id="btn-reset-cache" class="btn btn-secondary btn-full" disabled>
+          Reset Styling Cache
+        </button>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span id="system-status">Toggle ON to enable dark mode.</span>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
